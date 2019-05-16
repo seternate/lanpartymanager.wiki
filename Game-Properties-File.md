@@ -27,9 +27,9 @@ This field refers to the command-line argument used to connect directly to a ser
 ### openserver
 This field refers to the ability of the game to start a server outside of the game thorugh an extra `.exe` or command-line arguments. This field is either `true` or `false`.
 ### cover.url
-This field refers to an web URL of the cover to show for the _Client_. If the _Server_ provides covers by himself (see [Server Setup](/Server-Setup) this field can be empty.
+This field refers to an web URL of the cover to show for the _Client_. If the _Server_ provides covers by himself (see [Server Setup](/seternate/lanpartymanager/wiki/Server-Setup) this field can be empty.
 ## '.properties'-File Example
-This example shows the `.properties`-file for **_`Call of Duty 2`_**. More exmaples are provided under **TODO**.
+This example shows the `.properties`-file for **_`Call of Duty 2`_**. More exmaples are provided under [Game Properties File Examples](/seternate/lanpartymanager/wiki/Game-Properties-File-Example).
 * `file.server=cod2.7z`
 * `exe.file=CoD2MP_s.exe`
 * `exe.server=`
