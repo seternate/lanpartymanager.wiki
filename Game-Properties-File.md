@@ -7,5 +7,5 @@ This field refers the relative path of the `.exe` to start the game. The relativ
 ### exe.server
 This field refers the relative path of the `.exe` to start a server. The relative path must be within the gamefolder of the game to start a server. If no extra `executable` is needed/available leave this field empty.
 ### exe.param
-This field refers to the passed command-line arguments of the game. They are only passed if the game is started or a client tries to connect to a server. For server command-line arguments see [exe.server.param](exe.server.param)
+This field refers to the passed command-line arguments of the game. They are only passed if the game is started or a client tries to connect to a server. For server command-line arguments see [exe.server.param](#exeserverparam)
 ### exe.server.param
