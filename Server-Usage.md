@@ -17,6 +17,6 @@ Lists all running downloads.
 ### `download-stop #`
 Stops a specific download. Replace `#` with the downloadnumber from ['downloads`](#downloads).
 ### `restart`
-Restarts the _Server_ and reloads all `.properties`-file from the `games` folder.
+Restarts the _Server_ and reloads all `.properties`-file from the `games` folder and reloads the **settings**.
 ### `exit`
 Shutdown the _Server_.
