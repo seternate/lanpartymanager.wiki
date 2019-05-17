@@ -1,7 +1,7 @@
 ***
 # Lanpartymanager
 ***
-| Latest Version  | [**1.0**](seternate/lanpartymanager/releases)  | [Changelog](Changelogs)  |
+| Latest Version  | [**1.0**](seternate/lanpartymanager/releases)  | [Changelog](Changelog)  |
 |:---:|:---:|:---:|
 ***
 ## What is the Lanpartymanager ?
