@@ -11,7 +11,7 @@ This field refers to the passed command-line arguments of the game. They are onl
 ### exe.server.param
 This field refers to the passed command-line arguments for starting a server of the game. They are only passed if starting a server.
 ### name
-This field refers to the gamename.
+This field refers to the gamename. **Do not use** any special sign.
 ### version.format
 This field refers to the format, which is used to determine the version of the local available game on the _Client_ system. There are 2 options available:
 * `exe` the version is determined through the games `.exe`-file. It is the same version that is found in the properties under windows.
