@@ -9,6 +9,6 @@
 * [Server Settings](Server-Settings)
 * [Client Settings](Client-Settings)
 * [Game Properties File](Game-Properties-File)
-## [Log](Log)
+## [Changelogs](Changelog) 
 ## Examples
 * [Game Properties File Examples](Game-Properties-File-Examples)
