@@ -31,4 +31,4 @@ If a user has **opened a game** the **icon** of the last opened game is **shown*
 This window can be used to **organize the food-ordering**. It shows all users and their food-order as a list.
 ## Serverbrowser
 [[images/serverbrowser_window.png]]<p>
-
+In this window **all open servers** are shown **by user**. At the **first column** the **user** is choosed and then in the **second column** the **servers opened** by this user are shown. **Right clicking** a user allows to **copy** the **ip-address** to the clipboard or to **connect** to the last **opened server** of this user.<br>
