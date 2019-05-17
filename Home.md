@@ -1,5 +1,5 @@
 ***
-# Lanpartymanager
+[[images/logo.jpg]]
 ***
 | Latest Version  | [**1.0**](seternate/lanpartymanager/releases)  | [Changelog](Changelog)  |
 |:---:|:---:|:---:|
