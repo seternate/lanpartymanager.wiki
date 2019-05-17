@@ -7,4 +7,16 @@ Reloads all `.properties`-files from the `games` folder.
 ### `games`
 Lists all available games.
 ### `game #`
-Lists all detailed information of a specific game. Replace `#` with the gamenumber from [`games`](#games) 
+Lists all detailed information of a specific game. Replace `#` with the gamenumber from [`games`](#games).
+### `users`
+Lists all logged in users.
+### `user #`
+Lists all detailed information of a specific user. Replace `#` with the usernumber from [`users`](#users).
+### `downloads`
+Lists all running downloads.
+### `download-stop #`
+Stops a specific download. Replace `#` with the downloadnumber from ['downloads`](#downloads).
+### `restart`
+Restarts the _Server_ and reloads all `.properties`-file from the `games` folder.
+### `exit`
+Shutdown the _Server_.
