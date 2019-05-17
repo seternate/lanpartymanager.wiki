@@ -9,7 +9,7 @@ On every start the login window shows up. The username and the gamepath for the 
 ### Overview
 [[images/main_window_overlay.PNG]]<p>
 At the top of the window the local `ip-address` of the _Client_ is shown. The main window shows all available games. The `covers` of the games are either served by the _Server_ or the _Web_. To see all games the window can be scrolled down and up. If the mouse is over a game, the gameoverlay pops up like at the top middle game. <br>
-At the bottom right are the **Settings**, **Friendslist**, **Food-Ordering** and **Serverbrowser**, which can be opened.<br>
+At the bottom right are the [**Settings**](#Settings), [**Friendslist**](#Friendslist), [**Food-Ordering**](Food-Ordering) and [**Serverbrowser**](#Serverbrowser), which can be opened.<br>
 At the bottom left is the _Client_ status shown. 
 ### Overlay
 [[images/main_window_download.png]]<p>
@@ -17,13 +17,18 @@ At the bottom left is the _Client_ status shown.
 **The first icon** starts the game.<br>
 **The second icon** starts the **download and extraction** of the game. While the download is running the progress and downloadspeed are shown next to the icon. **To stop** the download press the icon again. After the game is downloaded the extraction progress is shown. This can be stopped too.<br>
 **The third icon** opens the games `.exe` within the explorer, if the game is downloaded allready.<br>
-**The fourth icon** opens a popup window to **connect to an open server**.<br>
+**The fourth icon** opens a popup window to **connect to an open server**. A **double click** is required for connecting.<br>
 **The fifth icon** opens a popup window to **start a new server**. If available a dedicated server is started.
 ## Settings
-[[images/settings_window.PNG]]
+[[images/settings_window.PNG]]<p>
+The **username** and **gamepath** can be **changed** in this window.
 ## Friendslist
-[[images/users_window.png]]
+[[images/users_window.png]]<p>
+This window **shows all users** logged into the _Server_. **Right clicking** a user allows to **copy** the **ip-address** to the clipboard or to **connect** to the last **opened server** of this user.<br>
+If a user has **opened a game** the **icon** of the last opened game is **shown** in front of the user.
 ## Food-Ordering
-[[images/food_ordering_window.PNG]]
+[[images/food_ordering_window.PNG]]<p>
+This window can be used to **organize the food-ordering**. It shows all users and their food-order as a list.
 ## Serverbrowser
-[[images/serverbrowser_window.png]]
+[[images/serverbrowser_window.png]]<p>
+
