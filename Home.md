@@ -11,5 +11,5 @@ This makes the whole game distribution as easy as possible - it's just **click '
 Browse the wiki to do the [first steps](/seternate/lanpartymanager/wiki/Server-Setup) with the Lanpartymanager. Feel free to add pages to the Wiki.
 ## Support
 Please contact me, if any problem occurs or anything is unclear on the usage.
-# Have fun on your next big **LAN**! 
+# Have fun on your next **LAN**! 
 ### Written by seternate.
