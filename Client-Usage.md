@@ -1,7 +1,7 @@
 In the following all windows and functionalities of the _Client_ application is discribed.
 ## Splashscreen
 [[images/splashscreen.PNG]]<p>
-The Splashscreens pops up on every start. The Application waits until the _Client_ connected once with the _`Server`_ and all resources are loaded. It is shown at least 3 seconds. If the application stops at the splashscreen something with the _Client-Server_ connection is wrong.
+The Splashscreens pops up on **every start**. The Application **waits** until the _Client_ **connected once** with the _`Server`_ and all resources are loaded. It is shown at least **3 seconds**. If the application **stops** at the splashscreen something with the _Client-Server_ **connection is wrong**. For **further information** the **logs** and the [FAQ](FAQ) can be used. 
 ## Login
 [[images/login_window.PNG]]<p>
 On every start the login window shows up. The username and the gamepath for the downloads can be changed. To open the main window hit `Finish`.
