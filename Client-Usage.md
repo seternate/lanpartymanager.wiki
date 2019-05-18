@@ -4,13 +4,13 @@ In the following all windows and functionalities of the _Client_ application is 
 The Splashscreens pops up on **every start**. The Application **waits** until the _Client_ **connected once** with the _`Server`_ and all resources are loaded. It is shown at least **3 seconds**. If the application **stops** at the splashscreen something with the _Client-Server_ **connection is wrong**. For **further information** the **logs** and the [FAQ](FAQ) can be used. 
 ## Login
 [[images/login_window.PNG]]<p>
-On every start the login window shows up. The username and the gamepath for the downloads can be changed. To open the main window hit `Finish`.
+On **every start** the login window shows up. The **username** and the **gamepath** for the downloads can be changed. To open the main window hit `Finish`.
 ## Main
 ### Overview
 [[images/main_window_overlay.PNG]]<p>
-At the top of the window the local `ip-address` of the _Client_ is shown. The main window shows all available games. The `covers` of the games are either served by the _Server_ or the _Web_. To see all games the window can be scrolled down and up. If the mouse is over a game, the gameoverlay pops up like at the top middle game. <br>
-At the bottom right are the [**Settings**](#Settings), [**Friendslist**](#Friendslist), [**Food-Ordering**](Food-Ordering) and [**Serverbrowser**](#Serverbrowser), which can be opened.<br>
-At the bottom left is the _Client_ status shown. 
+At the **top** of the window the **local** `ip-address` of the _Client_ is shown. The main window shows **all available games**. The `covers` of the games are either served by the _Server_ or the _Web_. To see all games the window can be **scrolled** down and up. If the mouse is over a game, the **gameoverlay pops up** like at the top middle game. <br>
+At the **bottom right** are the [**Settings**](#Settings), [**Friendslist**](#Friendslist), [**Food-Ordering**](Food-Ordering) and [**Serverbrowser**](#Serverbrowser), which can be opened.<br>
+At the **bottom left** is the _Clients_ **status** shown. 
 ### Overlay
 [[images/main_window_download.png]]<p>
 **The first line** represents the **name of the game** and the **second line** the **version** available on the _Server_. If the second line is empty no version information can be determined. <br>
