@@ -2,7 +2,7 @@ In the following the setup of the _Server_ is explained. This guide refers to th
 ## Download
 The _Server_ can be downloaded [here](https://www.github.com/seternate/lanpartymanager/releases). Please make sure to use the **latest** `Release`.
 ## Settings
-After downloading the latest `Release` there are some settings that can be changed. For more information read the [Server Settings](/seternate/lanpartymanager/wiki/Server-Settings) section.
+After downloading the latest `Release` there are some settings that can be changed. For more information read the [Server Settings](Server-Settings).
 ## Adding games
 ### Gamefiles
 The gamefiles are provided as a packed archive file like `.7z`. Before packing the gamefiles make sure that the **installed version** of the games are used. If the installed version is available pack the whole gamefolder as one archive. Do this for every game and copy the packed gamefiles into a directory of your choice. Now your gamefiles are ready to be downloaded. 
