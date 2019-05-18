@@ -1,4 +1,4 @@
-The following discribes the usage of the _Server_. Please read the [Server Setup](/seternate/lanpartymanager/wiki/Server-Setup) section first.
+In the following the usage of the _Server_ is discribed. Please read the [Server Setup](Server-Setup) first.
 ## Start
 After starting the _Server_ the folder with the [gamefiles](/seternate/lanpartymanager/wiki/Server-Setup#Gamefiles) have to be entered.
 ## Commands
