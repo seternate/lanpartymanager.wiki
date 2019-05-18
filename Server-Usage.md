@@ -1,6 +1,6 @@
 In the following the usage of the _Server_ is discribed. Please read the [Server Setup](Server-Setup) first.
 ## Start
-After starting the _Server_ the folder with the [gamefiles](/seternate/lanpartymanager/wiki/Server-Setup#Gamefiles) have to be entered.
+After starting the _Server_ the folder with the [gamefiles](Server-Setup#Gamefiles) have to be entered.
 ## Commands
 ### `rebuildgames`
 Reloads all `.properties`-files from the `games` folder.
