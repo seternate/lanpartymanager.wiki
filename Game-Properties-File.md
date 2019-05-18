@@ -25,7 +25,7 @@ This field refers to the ability of the game to connect directly to a server thr
 ### connect.param
 This field refers to the command-line argument used to connect directly to a server. This can be empty if [connect.direct](#connectdirect) is `false`. The wildcard `?` is used for the ip-address in the command-line argument.
 ### openserver
-This field refers to the ability of the game to start a server outside of the game thorugh an extra `.exe` or command-line arguments. This field is either `true` or `false`.
+This field refers to the ability of the game to start a server outside of the game through an extra `.exe` or command-line arguments. This field is either `true` or `false`.
 ### cover.url
 This field refers to an web URL of the cover to show for the _Client_. If the _Server_ provides covers by himself (see [Server Setup](/seternate/lanpartymanager/wiki/Server-Setup)) this field can be empty.
 ## '.properties'-File Example
