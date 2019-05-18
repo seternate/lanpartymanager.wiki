@@ -18,7 +18,8 @@ At the **bottom left** the _Clients_ **status** is shown.
 **The second icon** starts the **download and extraction** of the game. While the download is running the progress and downloadspeed are shown next to the icon. **To stop** the download press the icon again. After the game is downloaded the extraction progress is shown. This can be stopped too.<br>
 **The third icon** opens the games `.exe` within the explorer, if the game is downloaded allready.<br>
 **The fourth icon** opens a popup window to **connect to an open server**. A **double click** is required for connecting.<br>
-**The fifth icon** opens a popup window to **start a new server**. If available a dedicated server is started.
+**The fifth icon** opens a popup window to **start a new server**. If available a dedicated server is started.<br>
+The game is **downloaded automatically** if not available. 
 ## Settings
 [[images/settings_window.PNG]]<p>
 The **username** and **gamepath** can be **changed** in this window.
