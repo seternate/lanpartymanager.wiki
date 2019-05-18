@@ -9,7 +9,7 @@ This field refers the relative path of the `.exe` to start a server. The relativ
 ### exe.param
 This field refers to the passed command-line arguments of the game. They are only passed if the game is started or a client tries to connect to a server. For server command-line arguments see [exe.server.param](#exeserverparam).
 ### exe.server.param
-This field refers to the passed command-line arguments for starting a server of the game. They are only passed if starting a server.
+This field refers to the passed command-line arguments for starting a server of the game. They are only passed if a server is started.
 ### name
 This field refers to the gamename. **Do not use** any special sign.
 ### version.format
