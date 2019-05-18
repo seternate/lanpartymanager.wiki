@@ -10,5 +10,6 @@
 * [Client Settings](Client-Settings)
 * [Game Properties File](Game-Properties-File)
 ## [Changelogs](Changelog) 
+## [FAQ](FAQ)
 ## Examples
 * [Game Properties File Examples](Game-Properties-File-Examples)
