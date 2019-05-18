@@ -1,4 +1,4 @@
-In the following all windows and functionality of the _Client_ application is discribed.
+In the following all windows and functionalities of the _Client_ application is discribed.
 ## Splashscreen
 [[images/splashscreen.PNG]]<p>
 The Splashscreens pops up on every start. The Application waits until the _Client_ connected once with the _`Server`_ and all resources are loaded. It is shown at least 3 seconds. If the application stops at the splashscreen something with the _Client-Server_ connection is wrong.
