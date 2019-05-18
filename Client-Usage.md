@@ -10,7 +10,7 @@ On **every start** the login window shows up. The **username** and the **gamepat
 [[images/main_window_overlay.PNG]]<p>
 At the **top** of the window the **local** `ip-address` of the _Client_ is shown. The main window shows **all available games**. The `covers` of the games are either served by the _Server_ or the _Web_. To see all games the window can be **scrolled** down and up. If the mouse is over a game, the **gameoverlay pops up** like at the top middle game. <br>
 At the **bottom right** are the [**Settings**](#Settings), [**Friendslist**](#Friendslist), [**Food-Ordering**](Food-Ordering) and [**Serverbrowser**](#Serverbrowser), which can be opened.<br>
-At the **bottom left** is the _Clients_ **status** shown. 
+At the **bottom left** the _Clients_ **status** is shown. 
 ### Overlay
 [[images/main_window_download.png]]<p>
 **The first line** represents the **name of the game** and the **second line** the **version** available on the _Server_. If the second line is empty no version information can be determined. <br>
