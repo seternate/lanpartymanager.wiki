@@ -1,4 +1,4 @@
-The following shows some examples for game `.properties` files (see [Game Properties File](/seternate/lanpartymanager/wiki/Game-Properties-File)).
+The following shows some examples for game `.properties` files (see [Game Properties File](Game-Properties-File)).
 ### Age of Mythology
 * `file.server=ageofmythology.7z`
 * `exe.file=aomx.exe`
