@@ -1,5 +1,5 @@
 ----
 **Lanpartymanager**
 
-[About](Home)  | [Changelogs](Changelog)   |  [Gettings Started](Server-Setup)
+[About](Home) | [Changelogs](Changelog) | [Gettings Started](Server-Setup)
 --------|----------|---------
