@@ -1,6 +1,6 @@
 In the following the setup of the _Server_ is explained. This guide refers to the newest `Release`.
 ## Download
-The _Server_ can be downloaded under the [Release page](/seternate/lanpartymanager/releases). Please make sure to use the latest `Release`.
+The _Server_ can be downloaded [here](https://www.github.com/seternate/lanpartymanager/releases). Please make sure to use the **latest** `Release`.
 ## Settings
 After downloading the latest `Release` there are some settings that can be changed. For more information read the [Server Settings](/seternate/lanpartymanager/wiki/Server-Settings) section.
 ## Adding games
