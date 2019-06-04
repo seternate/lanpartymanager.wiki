@@ -4,6 +4,15 @@ All changelogs can be found in the following. Seperated Changelogs are used for 
 First Release.
 ***
 # Client
+## 1.0.6
+* changed dummyicon, dummycover and the application icon
+## 1.0.5
+* fixed the bug with the gameplay button, where the image changes randomly if the game has been started through the application
+## 1.0.4
+* updated mainstage images for the buttons on the bottom
+* added mouseover effect for the mainstage buttons
+* updated gameoverlay images
+* added new mouseover effect for the gamoverlay buttons
 ## 1.0.3
 * Fixed not exiting application bug, when the Preloaderstage was closed without finding a connection to the _Server_
 ## 1.0.2
