@@ -4,7 +4,7 @@ All changelogs can be found in the following. Seperated Changelogs are used for 
 First Release.
 ***
 # Client
-##
+## 1.1.0
 * The old images get deleted before downloading new images from the server
 * Gamefile archive is deleted if the download or the extraction fails
 * Updated JavaDoc's
