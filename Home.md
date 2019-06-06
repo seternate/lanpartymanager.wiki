@@ -1,7 +1,7 @@
 ***
 [[images/logo.jpg]]
 ***
-| Latest Version | [**Server - 1.0.0**](https://www.github.com/seternate/lanpartymanager/releases/tag/v1.0.0_s) | [**Client - 1.0.7**](https://www.github.com/seternate/lanpartymanager/releases/tag/v1.0.6_c) | [Changelog](Changelog) |
+| Latest Version | [**Server - 1.0.0**](https://www.github.com/seternate/lanpartymanager/releases/tag/v1.0.0_s) | [**Client - 1.1.0**](https://www.github.com/seternate/lanpartymanager/releases/tag/v1.1.0_c) | [Changelog](Changelog) |
 |:---:|:---:|:---:|:---:|
 ***
 ## What is the Lanpartymanager ?
