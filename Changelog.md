@@ -4,6 +4,9 @@ All changelogs can be found in the following. Seperated Changelogs are used for 
 First Release.
 ***
 # Client
+## 1.0.7
+* Updated gamplay button tooltip
+* Fixed some mouseover effect bugs
 ## 1.0.6
 * changed dummyicon, dummycover and the application icon
 ## 1.0.5
