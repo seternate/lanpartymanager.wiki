@@ -4,6 +4,12 @@ All changelogs can be found in the following. Seperated Changelogs are used for 
 First Release.
 ***
 # Client
+##
+* The old images get deleted before downloading new images from the server
+* Gamefile archive is deleted if the download or the extraction fails
+* Updated JavaDoc's
+## 1.0.8
+* Updated tooltips of the mainstage
 ## 1.0.7
 * Updated gamplay button tooltip
 * Fixed some mouseover effect bugs
