@@ -8,6 +8,7 @@ First Release.
 * Updated the tooltip of the download button at the gameoverlay
 * Updated the downloadbar text at the gameoverlay, if the download/extraction was interrupted
 * Fixed an application exiting bug, where it still runs in the background if any games or servers started through the application are still open 
+* Updated JavaDoc's
 ## 1.1.0
 * The old images get deleted before downloading new images from the server
 * Gamefile archive is deleted if the download or the extraction fails
