@@ -4,6 +4,13 @@ All changelogs can be found in the following. Seperated Changelogs are used for 
 First Release.
 ***
 # Client
+## 1.3.0
+*Fixed the resizing bug of all labels inside the GameOverlay
+*Fixed a command-line bug, where the command lines are not handed over properly to the games, especially for single connect commands
+*Fixed a logical server connect bug, where it was not possible to direct connect to a games server, if the gane do not support dedicated server setup 
+*Fixed a ServerConnectStage bug, where the closed servers are not up dated after being closed
+*Fixed a direct connect bug, where the server-executable was opened instead of the games-executable
+*Fixed a game start-button bug, where the server-executable was opened instead of the games-executable
 ## 1.2.0
 * Updated the tooltip of the download button at the gameoverlay
 * Updated the downloadbar text at the gameoverlay, if the download/extraction was interrupted
